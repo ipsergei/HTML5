@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Машина</title>
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        background: #e6f2ff;
+        overflow: hidden;
+    }
+    .car {
+        position: absolute;
+        bottom: 60px;
+        width: 200px;
+        height: 60px;
+        background: red;
+        border-radius: 10px;
+        right: 100vw;
+        animation-name: drive;
+        animation-duration: 3s;
+        animation-timing-function: linear;
+        animation-fill-mode: forwards;
+    }
+    .roof {
+        position: absolute;
+        top: -50px;
+        left: 20px;
+        width: 120px;
+        height: 50px;
+        background: rgb(255, 85, 85);
+        border-radius: 10px 10px 0 0;
+    }
+    .window {
+        position: absolute;
+        top: 10px;
+        left: 55px;
+        width: 45px;
+        height: 30px;
+        background: white;
+    }
+    .wheel {
+        position: absolute;
+        bottom: -15px;
+        width: 30px;
+        height: 30px;
+        background: black;
+        border-radius: 50%;
+    }
+    .wheel.left {
+        left: 30px;
+    }
+    .wheel.right {
+        right: 30px;
+    }
+    @keyframes drive {
+        from {
+            right: 100vw;
+        }
+        to {
+            right: 50px;
+        }
+    }
+</style>
+</head>
+<body>
+<div class="car">
+    <div class="roof">
+        <div class="window"></div>
+    </div>
+    <div class="wheel left"></div>
+    <div class="wheel right"></div>
+</div>
+</body>
+</html>
